@@ -1,0 +1,19 @@
+# Python / CAD environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Firmware / Build outputs
+.pio/
+build/
+*.bin
+*.elf
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
