@@ -27,7 +27,7 @@ flowchart LR
 ## Repository Structure
 
 ```text
-orbis-rover/
+roboball/
 ├── cad/
 │   ├── requirements.txt                # manifold3d, trimesh, numpy, scipy
 │   ├── scripts/
